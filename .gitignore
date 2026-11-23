@@ -50,7 +50,5 @@ builder-debug.yml
 builder-effective-config.yaml
 
 .vercel
-.env
 .env.local.example
-.env.local
-.env.production
+config.bat
